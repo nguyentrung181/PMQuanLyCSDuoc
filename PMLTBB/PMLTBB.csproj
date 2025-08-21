@@ -1,0 +1,415 @@
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{BE15DCBC-FB5F-4959-9E7E-634AFA24E193}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PMLTBB</RootNamespace>
+    <AssemblyName>PMLTBB</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="ClosedXML, Version=0.105.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.0.105.0\lib\netstandard2.0\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML.Parser, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1d5f7376574c51ec, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.Parser.2.0.0\lib\netstandard2.0\ClosedXML.Parser.dll</HintPath>
+    </Reference>
+    <Reference Include="DeepCloner, Version=0.10.0.0, Culture=neutral, PublicKeyToken=dc0b95cf99bf4e99, processorArchitecture=MSIL">
+      <HintPath>..\packages\DeepCloner.0.10.4\lib\net40\DeepCloner.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v21.2" />
+    <Reference Include="DevExpress.Charts.v21.2.Core, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.Desktop.v21.2" />
+    <Reference Include="DevExpress.Data.v21.2" />
+    <Reference Include="DevExpress.Printing.v21.2.Core" />
+    <Reference Include="DevExpress.Utils.v21.2" />
+    <Reference Include="DevExpress.Utils.v21.2.UI, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v21.2" />
+    <Reference Include="DevExpress.Sparkline.v21.2.Core" />
+    <Reference Include="DevExpress.XtraCharts.v21.2, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.UI, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.Wizard, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v21.2" />
+    <Reference Include="DevExpress.XtraGrid.v21.2, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v21.2, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v21.2, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DocumentFormat.OpenXml, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.1.1\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.1.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="Firebase, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FirebaseDatabase.net.5.0.0\lib\netstandard2.0\Firebase.dll</HintPath>
+    </Reference>
+    <Reference Include="FireSharp, Version=2.0.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FireSharp.2.0.4\lib\portable-net45+sl5+wp8+win8\FireSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="LiteDB, Version=5.0.17.0, Culture=neutral, PublicKeyToken=4ee40123013c9f27, processorArchitecture=MSIL">
+      <HintPath>..\packages\LiteDB.5.0.17\lib\net45\LiteDB.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions, Version=1.0.12.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Threading.Tasks.Extensions.Desktop, Version=1.0.168.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Async.1.0.168\lib\net40\Microsoft.Threading.Tasks.Extensions.Desktop.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RBush, Version=4.0.0.0, Culture=neutral, PublicKeyToken=c77e27b81f4d0187, processorArchitecture=MSIL">
+      <HintPath>..\packages\RBush.Signed.4.0.0\lib\net47\RBush.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Extensions, Version=2.2.28.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.28\lib\net45\System.Net.Http.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Primitives, Version=4.2.28.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.28\lib\net45\System.Net.Http.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reactive, Version=6.0.0.0, Culture=neutral, PublicKeyToken=94bc3704cddfc263, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Reactive.6.0.0\lib\net472\System.Reactive.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.7.0\lib\netstandard2.0\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Model\Bill.cs" />
+    <Compile Include="Model\Status\StatusBill.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Bill\AddBillF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Bill\AddBillF.Designer.cs">
+      <DependentUpon>AddBillF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Bill\BillPrintF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Bill\BillPrintF.Designer.cs">
+      <DependentUpon>BillPrintF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Bill\UpdateBillF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Bill\UpdateBillF.Designer.cs">
+      <DependentUpon>UpdateBillF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Medicine\MedicineOptions\AddMedicineOption.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Medicine\MedicineOptions\AddMedicineOption.Designer.cs">
+      <DependentUpon>AddMedicineOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FirebaseHelper\FirebaseHelper.cs" />
+    <Compile Include="HomeF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomeF.Designer.cs">
+      <DependentUpon>HomeF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\DefaultOptions\DefaultOptionMedicine.cs" />
+    <Compile Include="Model\PhieuNhap.cs" />
+    <Compile Include="Model\PhieuXuat.cs" />
+    <Compile Include="Model\SessionInfor.cs" />
+    <Compile Include="Model\Status\StatusNhap.cs" />
+    <Compile Include="Model\Status\StatusXuat.cs" />
+    <Compile Include="Model\User.cs" />
+    <Compile Include="Model\Status\StatusThuoc.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="LoginF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginF.Designer.cs">
+      <DependentUpon>LoginF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Export\AddExportF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Export\AddExportF.Designer.cs">
+      <DependentUpon>AddExportF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Export\UpdateExportF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Export\UpdateExportF.Designer.cs">
+      <DependentUpon>UpdateExportF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Import\AddImportF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Import\AddImportF.Designer.cs">
+      <DependentUpon>AddImportF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Import\UpdateImportF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Import\UpdateImportF.Designer.cs">
+      <DependentUpon>UpdateImportF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Medicine\ViewMedicineF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Medicine\ViewMedicineF.Designer.cs">
+      <DependentUpon>ViewMedicineF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Thuoc.cs" />
+    <Compile Include="testAddUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="testAddUser.Designer.cs">
+      <DependentUpon>testAddUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\NotiF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\NotiF.Designer.cs">
+      <DependentUpon>NotiF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Medicine\AddMedicineF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Medicine\AddMedicineF.Designer.cs">
+      <DependentUpon>AddMedicineF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Views Bill\BillListF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Views Bill\BillListF.Designer.cs">
+      <DependentUpon>BillListF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Views Export\ExportListF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Views Export\ExportListF.Designer.cs">
+      <DependentUpon>ExportListF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Views Import\ImportListF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Views Import\ImportListF.Designer.cs">
+      <DependentUpon>ImportListF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Views Medicine\DefaultOptionMedicineF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Views Medicine\DefaultOptionMedicineF.Designer.cs">
+      <DependentUpon>DefaultOptionMedicineF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Views Medicine\MedicineListF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Views Medicine\MedicineListF.Designer.cs">
+      <DependentUpon>MedicineListF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support\Medicine\UpdateMedicineF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support\Medicine\UpdateMedicineF.Designer.cs">
+      <DependentUpon>UpdateMedicineF.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Support\Bill\AddBillF.resx">
+      <DependentUpon>AddBillF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Bill\BillPrintF.resx">
+      <DependentUpon>BillPrintF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Bill\UpdateBillF.resx">
+      <DependentUpon>UpdateBillF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Medicine\MedicineOptions\AddMedicineOption.resx">
+      <DependentUpon>AddMedicineOption.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomeF.resx">
+      <DependentUpon>HomeF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginF.resx">
+      <DependentUpon>LoginF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Export\AddExportF.resx">
+      <DependentUpon>AddExportF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Export\UpdateExportF.resx">
+      <DependentUpon>UpdateExportF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Import\AddImportF.resx">
+      <DependentUpon>AddImportF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Import\UpdateImportF.resx">
+      <DependentUpon>UpdateImportF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Medicine\ViewMedicineF.resx">
+      <DependentUpon>ViewMedicineF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="testAddUser.resx">
+      <DependentUpon>testAddUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\NotiF.resx">
+      <DependentUpon>NotiF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Medicine\AddMedicineF.resx">
+      <DependentUpon>AddMedicineF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Views Bill\BillListF.resx">
+      <DependentUpon>BillListF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Views Export\ExportListF.resx">
+      <DependentUpon>ExportListF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Views Import\ImportListF.resx">
+      <DependentUpon>ImportListF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Views Medicine\DefaultOptionMedicineF.resx">
+      <DependentUpon>DefaultOptionMedicineF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Views Medicine\MedicineListF.resx">
+      <DependentUpon>MedicineListF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support\Medicine\UpdateMedicineF.resx">
+      <DependentUpon>UpdateMedicineF.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Report\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets" Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" />
+  <Target Name="EnsureBclBuildImported" BeforeTargets="BeforeBuild" Condition="'$(BclBuildImported)' == ''">
+    <Error Condition="!Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=317567." HelpKeyword="BCLBUILD2001" />
+    <Error Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="The build restored NuGet packages. Build the project again to include these packages in the build. For more information, see http://go.microsoft.com/fwlink/?LinkID=317568." HelpKeyword="BCLBUILD2002" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

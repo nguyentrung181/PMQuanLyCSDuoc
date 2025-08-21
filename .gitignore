@@ -1,0 +1,28 @@
+# Ignore build folders
+bin/
+obj/
+
+# Ignore Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore cache/backup
+*.vsidx
+*.cache
+*.log
+*.pdb
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+
+# Ignore packages (nếu dùng nuget thì giữ lại packages.config)
+packages/
+*.nupkg
+
+# Ignore publish profiles
+*.pubxml
+*.publishproj
